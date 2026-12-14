@@ -1,0 +1,9 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.CleveMay.CleveMayLocal
+
+#audit NLQC.Entropy.CleveMay.resourceEntropy_ge_controllableCorrelation
+#audit NLQC.Entropy.CleveMay.resourceEntropy_ge_controllableCorrelation_robust
+#audit NLQC.Entropy.CleveMay.entanglementOfFormation_ge_controllableCorrelation_robust
+#audit NLQC.Entropy.CleveMay.iSWAP_entropy_sandwich
+#audit NLQC.Entropy.CleveMay.DCNOT_entropy_sandwich
+#audit NLQC.Entropy.CleveMay.resourceEntropy_ge_cartan_localEquiv

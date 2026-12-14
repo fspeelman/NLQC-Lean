@@ -1,0 +1,14 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.HasegawaMataraarachchi.CDSAndUPP
+import NLQC.Papers.HasegawaMataraarachchi.EqualityCDS
+import NLQC.Papers.HasegawaMataraarachchi.FBB84SignRank
+
+#audit NLQC.Papers.HasegawaMataraarachchi.thm_main_zero
+#audit NLQC.Papers.HasegawaMataraarachchi.thm_main_one
+#audit NLQC.Papers.HasegawaMataraarachchi.thm_main_exact
+#audit NLQC.Core.fBB84_logb_signRank_le
+#audit NLQC.Papers.HasegawaMataraarachchi.thm_cds_randomness_lower_bound
+#audit NLQC.Papers.HasegawaMataraarachchi.cor_cds_upp_pp
+#audit NLQC.Papers.HasegawaMataraarachchi.thm_cds_randomness_lower_bound_log
+#audit NLQC.Papers.HasegawaMataraarachchi.cds_randomness_equality
+#audit NLQC.Papers.HasegawaMataraarachchi.prop_eq_upper

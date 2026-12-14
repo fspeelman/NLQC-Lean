@@ -1,0 +1,13 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.PauwelsPauliOrbits.BlochVectors
+import NLQC.Papers.PauwelsPauliOrbits.Qudit
+import NLQC.Papers.PauwelsPauliOrbits.ThreeQubit
+
+#audit NLQC.Papers.PauwelsPauliOrbits.orbitU_cyrilVec_mem_iff_dyadic
+#audit NLQC.Papers.PauwelsPauliOrbits.orbitU_cyrilVec_pi_div_three_not_mem
+#audit NLQC.Papers.PauwelsPauliOrbits.tableOne_exact
+#audit NLQC.Papers.PauwelsPauliOrbits.orbitBasis_localizes_one
+#audit NLQC.Papers.PauwelsPauliOrbits.orbitBasis_localizes_two
+#audit NLQC.Papers.PauwelsPauliOrbits.regular_exactLevel
+#audit NLQC.Papers.PauwelsPauliOrbits.czartowski_orthonormal_iff
+#audit NLQC.Papers.PauwelsPauliOrbits.bloch_cyrilVec

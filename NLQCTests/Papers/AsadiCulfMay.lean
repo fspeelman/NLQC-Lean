@@ -1,0 +1,20 @@
+import NLQCTests.AuditCommand
+import NLQC.Core.CDQS.CDSRoute
+import NLQC.Papers.AsadiCulfMay.Applications
+import NLQC.Papers.AsadiCulfMay.ClassInclusion
+import NLQC.Papers.AsadiCulfMay.RoutingOmegaOne
+
+#audit NLQC.Papers.AsadiCulfMay.rankBound
+#audit NLQC.Papers.AsadiCulfMay.fBB84_nondetRank_bound
+#audit NLQC.Core.CDS.exists_route_bit
+#audit NLQC.Core.CDS.perfect_route_of_cds
+#audit NLQC.Papers.AsadiCulfMay.ppCDS_nondetRank
+#audit NLQC.Papers.AsadiCulfMay.pcCDS_nondetRank
+#audit NLQC.Papers.AsadiCulfMay.pCDS_subset
+#audit NLQC.Papers.AsadiCulfMay.pFR_subset
+#audit NLQC.Papers.AsadiCulfMay.rank_notGtPattern_ge
+#audit NLQC.Papers.AsadiCulfMay.rank_notGt_le
+#audit NLQC.Papers.AsadiCulfMay.FRone_gt
+#audit NLQC.Math.qnp_eq_ite
+#audit NLQC.Math.qnp_andBit
+#audit NLQC.Entropy.appendixOmegaOne_holds

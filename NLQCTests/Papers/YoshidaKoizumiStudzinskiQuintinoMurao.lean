@@ -1,0 +1,8 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.YoshidaKoizumiStudzinskiQuintinoMurao.Main
+
+#audit NLQC.RepTheory.scoreU_optPBT_ge
+#audit NLQC.Math.youngIncidence_mul_transpose_apply
+#audit NLQC.Math.dotProduct_mul_transpose_mulVec_le_gramTransferVec
+#audit NLQC.Math.exists_pbtTrialVec_le_sq
+#audit NLQC.RepTheory.exists_optPBT_fullDiamond_le

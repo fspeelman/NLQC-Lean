@@ -1,0 +1,12 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.TomamichelFehrKaniewskiWehner.BB84QPV
+
+#audit NLQC.Papers.TomamichelFehrKaniewskiWehner.th_perfect_single
+#audit NLQC.Papers.TomamichelFehrKaniewskiWehner.th_perfect
+#audit NLQC.Papers.TomamichelFehrKaniewskiWehner.th_gen_orthonormal
+#audit NLQC.Papers.TomamichelFehrKaniewskiWehner.th_gen_bb84_errors
+#audit NLQC.Papers.TomamichelFehrKaniewskiWehner.th_gen_bb84_common_errors
+#audit NLQC.Papers.TomamichelFehrKaniewskiWehner.th_gen_display_typo
+#audit NLQC.Papers.TomamichelFehrKaniewskiWehner.splitSuccess_eq_choi
+#audit NLQC.Papers.TomamichelFehrKaniewskiWehner.splitSuccess_le
+#audit NLQC.Papers.TomamichelFehrKaniewskiWehner.splitSuccess_attained

@@ -1,0 +1,12 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.EscolaFarrasSpeelmanParallel.Parallel
+import NLQC.Papers.EscolaFarrasSpeelmanParallel.PrepareMeasure
+import NLQC.Papers.EscolaFarrasSpeelmanParallel.RandomOneRound
+import NLQC.Papers.EscolaFarrasSpeelmanParallel.SingleRound
+
+#audit NLQC.Papers.EscolaFarrasSpeelmanParallel.lemma_w_FS_single
+#audit NLQC.Papers.EscolaFarrasSpeelmanParallel.coro_1_round_direct
+#audit NLQC.Papers.EscolaFarrasSpeelmanParallel.thm_main_bb84_parallel_direct
+#audit NLQC.Papers.EscolaFarrasSpeelmanParallel.thm_main_routing_parallel_direct
+#audit NLQC.Papers.EscolaFarrasSpeelmanParallel.thm_main_routing_prepareMeasure_parallel_direct
+#audit NLQC.Papers.EscolaFarrasSpeelmanParallel.rounding_count_step_fails

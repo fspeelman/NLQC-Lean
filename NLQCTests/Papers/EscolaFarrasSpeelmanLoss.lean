@@ -1,0 +1,17 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.EscolaFarrasSpeelmanLoss.LossyBB84
+import NLQC.Papers.EscolaFarrasSpeelmanLoss.MBasisFive
+import NLQC.Papers.EscolaFarrasSpeelmanLoss.RandomLoss
+import NLQC.Papers.EscolaFarrasSpeelmanLoss.RandomMBasis
+import NLQC.Papers.EscolaFarrasSpeelmanLoss.Sequential
+
+#audit NLQC.Papers.EscolaFarrasSpeelmanLoss.result_section_two
+#audit NLQC.Papers.EscolaFarrasSpeelmanLoss.cond_wrong_gt_wrong
+#audit NLQC.Papers.EscolaFarrasSpeelmanLoss.lemma_D_ge_two_eta_Delta
+#audit NLQC.Papers.EscolaFarrasSpeelmanLoss.thm_sequential_repetition_noPE
+#audit NLQC.Papers.EscolaFarrasSpeelmanLoss.theorem_q_le_n_half_direct
+#audit NLQC.Papers.EscolaFarrasSpeelmanLoss.pans_le_inv_m_of_perr_zero_le_five
+#audit NLQC.Papers.EscolaFarrasSpeelmanLoss.five_three_two_secure
+#audit NLQC.Papers.EscolaFarrasSpeelmanLoss.holds_on_less_than_beta_exponent_pos_three
+#audit NLQC.Papers.EscolaFarrasSpeelmanLoss.holds_on_less_than_beta_exponent_pos_five
+#audit NLQC.Papers.EscolaFarrasSpeelmanLoss.theorem_q_le_n_half_m_basis_direct

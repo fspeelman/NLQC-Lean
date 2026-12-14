@@ -1,0 +1,22 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.FolkertsmaGrinkoMuussSpeelman.Results.ExactPaper
+import NLQC.Papers.FolkertsmaGrinkoMuussSpeelman.Results.RobustPaper
+
+#audit NLQC.Results.ExactPaper.thm_badHaarNull_ae
+#audit NLQC.Results.ExactPaper.thm_measHaarNull_ii_ae
+#audit NLQC.exists_unitary_no_finite_exact_implementation
+#audit NLQC.Results.ExactPaper.lem_finiteunionoforbits
+#audit NLQC.Results.ExactPaper.lem_algebraic_values
+#audit NLQC.Results.ExactPaper.thm_explicit_gate
+#audit NLQC.Results.ExactPaper.cor_localizable
+#audit NLQC.Results.RobustPaper.thm_haar_fraction
+#audit NLQC.Results.RobustPaper.thm_haar_fraction_pvm
+#audit NLQC.Results.RobustPaper.cor_almost_every
+#audit NLQC.Results.RobustPaper.thm_swap_haar
+#audit NLQC.Results.RobustPaper.cor_universal_d2
+#audit NLQC.Results.RobustPaper.cor_universal_pvm_explicit
+#audit NLQC.Results.RobustPaper.lem_free_classical_compression
+#audit NLQC.Results.RobustPaper.cor_free_classical_haar
+#audit NLQC.Results.RobustPaper.thm_explicit_protocol
+#audit NLQC.Results.RobustPaper.thm_explicit_one_quantum_tradeoff
+#audit NLQC.Results.RobustPaper.thm_explicit_one_loscc_qubits

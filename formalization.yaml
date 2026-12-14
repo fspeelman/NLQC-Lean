@@ -1,0 +1,183 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "NLQC-Lean"
+  description: >-
+    Lean 4 formalizations of selected results from 33 papers on non-local
+    quantum computation, quantum position verification, port-based
+    teleportation, measurement localization and supporting mathematics.
+  authors:
+    - "Florian Speelman"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Perfect non-local quantum computation is impossible"
+    id: "https://arxiv.org/abs/2609.40228"
+    relationship: formalizes
+    note: "See docs/sources/FolkertsmaGrinkoMuussSpeelman.md for scope."
+  - title: "Asymptotic teleportation scheme as a universal programmable quantum processor"
+    id: "https://arxiv.org/abs/0807.4568v2"
+    relationship: formalizes
+    note: "See docs/sources/IshizakaHiroshima.md for scope."
+  - title: "Simplified instantaneous non-local quantum computation with applications to position-based cryptography"
+    id: "https://arxiv.org/abs/1101.1065v3"
+    relationship: formalizes
+    note: "See docs/sources/BeigiKonig.md for scope."
+  - title: "Fast protocols for local implementation of bipartite nonlocal unitaries"
+    id: "https://arxiv.org/abs/1109.5013v2"
+    relationship: formalizes
+    note: "See docs/sources/YuGriffithsCohen.md for scope."
+  - title: "Fast controlled unitary protocols using group or quasigroup structures"
+    id: "https://arxiv.org/abs/1112.0307v3"
+    relationship: formalizes
+    note: "See docs/sources/YuControlled.md for scope."
+  - title: "Optimal port-based teleportation"
+    id: "https://arxiv.org/abs/1707.08456v1"
+    relationship: formalizes
+    note: "See docs/sources/MozrzymasStudzinskiStrelchukHorodecki.md for scope."
+  - title: "Asymptotic performance of port-based teleportation"
+    id: "https://arxiv.org/abs/1809.10751v2"
+    relationship: formalizes
+    note: "See docs/sources/ChristandlLeditzkyMajenzSmithSpeelmanWalter.md for scope."
+  - title: "Probabilistic unitary synthesis with optimal accuracy"
+    id: "https://arxiv.org/abs/2301.06307v2"
+    relationship: formalizes
+    note: "See docs/sources/AkibueKatoTani.md for scope."
+  - title: "One-to-one correspondence between deterministic port-based teleportation and unitary estimation"
+    id: "https://arxiv.org/abs/2408.11902v3"
+    relationship: formalizes
+    note: "See docs/sources/YoshidaKoizumiStudzinskiQuintinoMurao.md for scope."
+  - title: "A simple proof of unitary parallelization via port-based teleportation"
+    id: "https://arxiv.org/abs/2610.30761v1"
+    relationship: formalizes
+    note: "See docs/sources/AnshuNguyen.md for scope."
+  - title: "Complexity of causal order structure in distributed quantum information processing and its trade-off with entanglement"
+    id: "https://arxiv.org/abs/1810.08447v2"
+    relationship: formalizes
+    note: "See docs/sources/WakakuwaSoedaMurao.md for scope."
+  - title: "Bounds on instantaneous nonlocal quantum computation"
+    id: "https://arxiv.org/abs/1810.00994v2"
+    relationship: formalizes
+    note: "See docs/sources/GonzalesChitambar.md for scope."
+  - title: "Optimal universal programming of unitary gates"
+    id: "https://arxiv.org/abs/2007.10363v3"
+    relationship: formalizes
+    note: "See docs/sources/YangRennerChiribella.md for scope."
+  - title: "Rank lower bounds on non-local quantum computation"
+    id: "https://arxiv.org/abs/2402.18647v4"
+    relationship: formalizes
+    note: "See docs/sources/AsadiCulfMay.md for scope."
+  - title: "A complexity theory for non-local quantum computation"
+    id: "https://arxiv.org/abs/2505.23893v3"
+    relationship: formalizes
+    note: "See docs/sources/BluhmComplexity.md for scope."
+  - title: "Lower bounds on non-local computation from controllable correlation"
+    id: "https://arxiv.org/abs/2602.00255v4"
+    relationship: formalizes
+    note: "See docs/sources/CleveMay.md for scope."
+  - title: "Equivalence of non-local computation tasks beyond Clifford operations"
+    id: "https://arxiv.org/abs/2606.26354v2"
+    relationship: formalizes
+    note: "See docs/sources/BluhmBeyondClifford.md for scope."
+  - title: "New lower bounds for CDS and f-routing"
+    id: "https://arxiv.org/abs/2609.24291v1"
+    relationship: formalizes
+    note: "See docs/sources/HasegawaMataraarachchi.md for scope."
+  - title: "A Monogamy-of-Entanglement Game With Applications to Device-Independent Quantum Cryptography"
+    id: "https://arxiv.org/abs/1210.4359v3"
+    relationship: formalizes
+    note: "See docs/sources/TomamichelFehrKaniewskiWehner.md for scope."
+  - title: "A single-qubit position verification protocol that is secure against multi-qubit attacks"
+    id: "https://arxiv.org/abs/2104.06301v3"
+    relationship: formalizes
+    note: "See docs/sources/BluhmChristandlSpeelman.md for scope."
+  - title: "Single-qubit loss-tolerant quantum position verification protocol secure against entangled attackers"
+    id: "https://arxiv.org/abs/2212.03674v3"
+    relationship: formalizes
+    note: "See docs/sources/EscolaFarrasSpeelmanLoss.md for scope."
+  - title: "Lossy-and-Constrained Extended Non-Local Games with Applications to Quantum Cryptography"
+    id: "https://arxiv.org/abs/2405.13717v2"
+    relationship: formalizes
+    note: "See docs/sources/EscolaFarrasSpeelmanConstrained.md for scope."
+  - title: "A quantum cloning game with applications to quantum position verification"
+    id: "https://arxiv.org/abs/2410.22157v1"
+    relationship: formalizes
+    note: "See docs/sources/EscolaFarrasQuantumCloning.md for scope."
+  - title: "Quantum position verification in one shot: parallel repetition of the f-BB84 and f-routing protocols"
+    id: "https://arxiv.org/abs/2503.09544v1"
+    relationship: formalizes
+    note: "See docs/sources/EscolaFarrasSpeelmanParallel.md for scope."
+  - title: "Arbitrarily Loss-Tolerant Quantum Position Verification in a Single Execution"
+    id: "https://arxiv.org/abs/2606.25037v2"
+    relationship: formalizes
+    note: "See docs/sources/EscolaFarrasSkoricSpeelman.md for scope."
+  - title: "Quantum gate lower bounds for loss-tolerant position verification"
+    id: "https://arxiv.org/abs/2608.16495v1"
+    relationship: formalizes
+    note: "See docs/sources/MayVerduynLunel.md for scope."
+  - title: "Orthogonality Broadcasting and Quantum Position Verification"
+    id: "https://arxiv.org/abs/2311.00677v3"
+    relationship: formalizes
+    note: "See docs/sources/GeorgeOrthogonalityBroadcasting.md for scope."
+  - title: "Classification of joint quantum measurements based on entanglement cost of localization"
+    id: "https://arxiv.org/abs/2408.00831v2"
+    relationship: formalizes
+    note: "See docs/sources/PauwelsLocalization.md for scope."
+  - title: "Symmetric Localizable Multipartite Quantum Measurements from Pauli Orbits"
+    id: "https://arxiv.org/abs/2509.01851v2"
+    relationship: formalizes
+    note: "See docs/sources/PauwelsPauliOrbits.md for scope."
+  - title: "Localization of joint quantum measurements on ℂ^d ⊗ ℂ^d by entangled resources with Schmidt number at most d"
+    id: "https://arxiv.org/abs/2601.02660v2"
+    relationship: formalizes
+    note: "See docs/sources/AkibueMiyazaki.md for scope."
+  - title: "On the sum and product of continued fractions"
+    id: "Annals of Mathematics 48(4), 966–993 (1947)"
+    relationship: formalizes
+    note: "See docs/sources/Hall1947.md for scope."
+  - title: "On sums of projections"
+    id: "https://doi.org/10.1023/A:1020193804109"
+    relationship: formalizes
+    note: "See docs/sources/KruglyakRabanovichSamoilenko.md for scope."
+  - title: "Principal submatrices, restricted invertibility, and a quantitative Gauss–Lucas theorem"
+    id: "https://arxiv.org/abs/1609.04187"
+    relationship: formalizes
+    note: "See docs/sources/Ravichandran2016.md for scope."
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/fspeelman/NLQC"
+    relationship: "other"
+    note: "Formalization of arXiv:2609.40228 and companion notes."
+
+automation:
+  methods:
+    - method: agent
+    - method: other
+      tool_setup: >-
+        Lean checks externally computed certificates for measurement
+        localization and the six-state game.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    Correspondence with the papers has not been independently verified
+    for every result.
+
+status:
+  scope: >-
+    Selected results and shared finite-dimensional models. The guides in
+    docs/sources/ specify the assumptions and coverage for each paper.
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: >-
+    See docs/ERRATA_AND_IMPROVEMENTS.md for counterexamples and proof
+    changes, and docs/CONVENTIONS.md for error and resource conventions.

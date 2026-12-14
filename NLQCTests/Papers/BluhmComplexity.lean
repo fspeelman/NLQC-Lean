@@ -1,0 +1,25 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.BluhmComplexity.ApproxCatalysis
+import NLQC.Papers.BluhmComplexity.BoundedWorkspaceSuccess
+import NLQC.Papers.BluhmComplexity.CDQSAmplificationLinear
+import NLQC.Papers.BluhmComplexity.CDQSPrimeArbitrary
+import NLQC.Papers.BluhmComplexity.Interchange
+import NLQC.Papers.BluhmComplexity.Simplifications
+
+#audit NLQC.Papers.BluhmComplexity.thm_measureandroute
+#audit NLQC.Papers.BluhmComplexity.cdqs_cycle
+#audit NLQC.Papers.BluhmComplexity.routing_cdqs_equivalence
+#audit NLQC.Papers.BluhmComplexity.routing_measure_equivalence
+#audit NLQC.Papers.BluhmComplexity.cfswap_to_route
+#audit NLQC.Papers.BluhmComplexity.distinguish_success
+#audit NLQC.Papers.BluhmComplexity.thm_PaulitoCDQS
+#audit NLQC.Papers.BluhmComplexity.pauliCDQS_printed_security_false
+#audit NLQC.Papers.BluhmComplexity.exists_uniform_final_env
+#audit NLQC.Papers.BluhmComplexity.cdqsAmplification
+#audit NLQC.Papers.BluhmComplexity.cdqsAmplificationFullNorm
+#audit NLQC.Papers.BluhmComplexity.succeedsMeasure_iff_bb84Success
+#audit NLQC.Papers.BluhmComplexity.cdqsPrime_arbitrary
+#audit NLQC.Papers.BluhmComplexity.exact_measure_signRank
+#audit NLQC.Papers.BluhmComplexity.exact_cfswap_signRank
+#audit NLQC.Papers.BluhmComplexity.exact_cfpauli_signRank
+#audit NLQC.Papers.BluhmComplexity.exact_phase_signRank

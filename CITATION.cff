@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use these formalizations."
+title: "NLQC-Lean: Machine-Checked Proofs in Non-Local Quantum Computation and Quantum Position Verification"
+type: software
+authors:
+  - family-names: Speelman
+    given-names: Florian
+repository-code: "https://github.com/fspeelman/NLQC-Lean"
+url: "https://github.com/fspeelman/NLQC-Lean"
+license: Apache-2.0
+keywords:
+  - lean4
+  - mathlib
+  - formal-verification
+  - quantum-information
+  - non-local-quantum-computation
+  - quantum-position-verification
+  - port-based-teleportation

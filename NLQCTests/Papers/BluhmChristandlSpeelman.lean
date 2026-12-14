@@ -1,0 +1,13 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.BluhmChristandlSpeelman.InnerProduct
+
+#audit NLQC.Papers.BluhmChristandlSpeelman.main_result_route_core
+#audit NLQC.Papers.BluhmChristandlSpeelman.second_main_result_bb84_core
+#audit NLQC.Papers.BluhmChristandlSpeelman.thm_intro_IP_lower_bounds
+#audit NLQC.Papers.BluhmChristandlSpeelman.prop_measurements_equivalent
+#audit NLQC.Papers.BluhmChristandlSpeelman.prop_repitition
+#audit NLQC.Papers.BluhmChristandlSpeelman.prop_repitition_avg
+#audit NLQC.Papers.BluhmChristandlSpeelman.thm_second_main_result
+#audit NLQC.Papers.BluhmChristandlSpeelman.prop_repitition_counterexample
+#audit NLQC.Papers.BluhmChristandlSpeelman.noise_honest_printed_step_fails
+#audit NLQC.Papers.BluhmChristandlSpeelman.thm_noise_robustness_honest

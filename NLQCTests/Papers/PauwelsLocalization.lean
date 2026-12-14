@@ -1,0 +1,18 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.PauwelsLocalization.ClarkScheme
+import NLQC.Papers.PauwelsLocalization.ThreeQubitSupplement
+import NLQC.Papers.PauwelsLocalization.TwistedBellUniqueness
+
+#audit NLQC.Papers.PauwelsLocalization.theorem_one
+#audit NLQC.Papers.PauwelsLocalization.theorem_two
+#audit NLQC.Papers.PauwelsLocalization.printed_equivalence_collapses
+#audit NLQC.Papers.PauwelsLocalization.app_gram
+#audit NLQC.Papers.PauwelsLocalization.e2_gram_erratum
+#audit NLQC.Papers.PauwelsLocalization.app3qubit_m98Supp_eq_local_mul
+#audit NLQC.Papers.PauwelsLocalization.app3qubit_m98Supp_isoEntangled
+#audit NLQC.Papers.PauwelsLocalization.clark_failures
+#audit NLQC.Papers.PauwelsLocalization.printedChainCost_single
+#audit NLQC.Papers.PauwelsLocalization.chainCost_single
+#audit NLQC.Papers.PauwelsLocalization.tbsmQuditMeas_threeEbit
+#audit NLQC.Papers.PauwelsLocalization.tbsmQuditMeas_unique
+#audit NLQC.Papers.PauwelsLocalization.tbsmQuditMeas_two_eq

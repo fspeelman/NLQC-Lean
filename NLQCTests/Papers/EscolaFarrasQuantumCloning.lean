@@ -1,0 +1,13 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.EscolaFarrasQuantumCloning.KParty
+import NLQC.Papers.EscolaFarrasQuantumCloning.RoutingParallelErratum
+import NLQC.Papers.EscolaFarrasQuantumCloning.TwoParty
+
+#audit NLQC.Papers.EscolaFarrasQuantumCloning.thm_w_k_parties_EPR
+#audit NLQC.Papers.EscolaFarrasQuantumCloning.thm_optimal2QCGparallel
+#audit NLQC.Papers.EscolaFarrasQuantumCloning.thm_routing_3_4_bell
+#audit NLQC.Papers.EscolaFarrasQuantumCloning.thm_routing_3_4_prepareMeasure_fails
+#audit NLQC.Papers.EscolaFarrasQuantumCloning.thm_routing_3_4_prepareMeasure_value
+#audit NLQC.Papers.EscolaFarrasQuantumCloning.thm_routing_n_parallel_false_two
+#audit NLQC.Papers.EscolaFarrasQuantumCloning.thm_routing_n_parallel_false
+#audit NLQC.Papers.EscolaFarrasQuantumCloning.thm_routing_n_parallel_purified

@@ -1,0 +1,12 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.EscolaFarrasSpeelmanConstrained.LocalGuessing
+import NLQC.Papers.EscolaFarrasSpeelmanConstrained.ThreeBasesExact
+import NLQC.Papers.EscolaFarrasSpeelmanConstrained.ThreeBasesLevels
+
+#audit NLQC.Papers.EscolaFarrasSpeelmanConstrained.result_3_bases_holds
+#audit NLQC.Papers.EscolaFarrasSpeelmanConstrained.result_3_bases_attained
+#audit NLQC.Papers.EscolaFarrasSpeelmanConstrained.result_3_bases_value
+#audit NLQC.Papers.EscolaFarrasSpeelmanConstrained.level_one_value_three_quarters
+#audit NLQC.Papers.EscolaFarrasSpeelmanConstrained.level_one_exceeds_curve
+#audit NLQC.Papers.EscolaFarrasSpeelmanConstrained.prop_bound_local_guess
+#audit NLQC.Core.LossBB84.isLossConstrainedBound_lossConstrainedValue

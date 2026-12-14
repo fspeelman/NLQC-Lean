@@ -1,0 +1,10 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.EscolaFarrasSkoricSpeelman.CommittedParallel
+import NLQC.Papers.EscolaFarrasSkoricSpeelman.Sequential
+
+#audit NLQC.Papers.EscolaFarrasSkoricSpeelman.lem_strategy_form
+#audit NLQC.Papers.EscolaFarrasSkoricSpeelman.eq_acceptance_normal_form
+#audit NLQC.Papers.EscolaFarrasSkoricSpeelman.thm_main
+#audit NLQC.Papers.EscolaFarrasSkoricSpeelman.thm_main_mixed
+#audit NLQC.Papers.EscolaFarrasSkoricSpeelman.lem_seq_one_round
+#audit NLQC.Papers.EscolaFarrasSkoricSpeelman.thm_seq_soundness
