@@ -4,6 +4,8 @@ import NLQC.Papers.BluhmComplexity.BoundedWorkspaceSuccess
 import NLQC.Papers.BluhmComplexity.CDQSAmplificationLinear
 import NLQC.Papers.BluhmComplexity.CDQSPrimeArbitrary
 import NLQC.Papers.BluhmComplexity.Interchange
+import NLQC.Papers.BluhmComplexity.PerfectRouting
+import NLQC.Papers.BluhmComplexity.RankBudgets
 import NLQC.Papers.BluhmComplexity.Simplifications
 
 #audit NLQC.Papers.BluhmComplexity.thm_measureandroute
@@ -23,3 +25,7 @@ import NLQC.Papers.BluhmComplexity.Simplifications
 #audit NLQC.Papers.BluhmComplexity.exact_cfswap_signRank
 #audit NLQC.Papers.BluhmComplexity.exact_cfpauli_signRank
 #audit NLQC.Papers.BluhmComplexity.exact_phase_signRank
+#audit NLQC.Papers.BluhmComplexity.route_to_private_cdqs
+#audit NLQC.Papers.BluhmComplexity.routing_iff_private_cdqs
+#audit NLQC.Papers.BluhmComplexity.routing_measure_budgets
+#audit NLQC.Papers.BluhmComplexity.exact_routing_iff_measure_rank_one

@@ -1,8 +1,8 @@
 # NLQC-Lean
 
-This library formalizes selected results from 33 papers in Lean 4. It covers
-non-local quantum computation (NLQC), quantum position verification (QPV),
-port-based teleportation, measurement localization and supporting mathematics.
+This Lean 4 library formalizes selected results from 31 papers on non-local
+quantum computation (NLQC), quantum position verification (QPV),
+port-based teleportation and measurement localization.
 
 - **Find a theorem** in the [NLQC/QPV results index](docs/RESULTS.md), or choose a paper below. The guides link directly to the statements and identify changes in assumptions or conclusions.
 - **Check a correction** in the [corrections guide](docs/ERRATA_AND_IMPROVEMENTS.md). It distinguishes counterexamples to statements from gaps in proofs.
@@ -71,7 +71,7 @@ The [paper modules](NLQC/Papers/) use shared [quantum-information definitions
 and proofs](NLQC/Core/) and [mathematical lemmas](NLQC/Math/).
 Import individual modules directly. The root module `NLQC` has no imports.
 
-## Papers and theorem maps (33)
+## Papers and theorem maps (31)
 
 ### Impossibility & Low-Error NLQC Lower Bounds (1)
 | Paper | Reference | Code | Theorems |
@@ -103,9 +103,10 @@ Import individual modules directly. The root module `NLQC` has no imports.
 | **Bluhm, Höfer, May, Speelman & Verduyn Lunel (2026)** — *Equivalence of non-local computation tasks beyond Clifford operations* | [arXiv:2606.26354v2](https://arxiv.org/abs/2606.26354v2) | [Lean](NLQC/Papers/BluhmBeyondClifford/) | [Guide](docs/sources/BluhmBeyondClifford.md) |
 | **Hasegawa & Mataraarachchi (2026)** — *New lower bounds for CDS and f-routing* | [arXiv:2609.24291v1](https://arxiv.org/abs/2609.24291v1) | [Lean](NLQC/Papers/HasegawaMataraarachchi/) | [Guide](docs/sources/HasegawaMataraarachchi.md) |
 
-### QPV, Monogamy-of-Entanglement, Loss Tolerance & Cloning Games (8)
+### QPV, Monogamy-of-Entanglement, Loss Tolerance & Cloning Games (9)
 | Paper | Reference | Code | Theorems |
 |---|---|---|---|
+| **Chandran, Goyal, Moriarty & Ostrovsky (CRYPTO 2009)** — *Position-based cryptography* | [DOI:10.1007/978-3-642-03356-8_23](https://doi.org/10.1007/978-3-642-03356-8_23) | [Lean](NLQC/Papers/ChandranGoyalMoriartyOstrovsky/) | [Guide](docs/sources/ChandranGoyalMoriartyOstrovsky.md) |
 | **Tomamichel, Fehr, Kaniewski & Wehner (NJP 2013)** — *A Monogamy-of-Entanglement Game With Applications to Device-Independent Quantum Cryptography* | [arXiv:1210.4359v3](https://arxiv.org/abs/1210.4359v3) | [Lean](NLQC/Papers/TomamichelFehrKaniewskiWehner/) | [Guide](docs/sources/TomamichelFehrKaniewskiWehner.md) |
 | **Bluhm, Christandl & Speelman (Nature Physics 2022)** — *A single-qubit position verification protocol that is secure against multi-qubit attacks* | [arXiv:2104.06301v3](https://arxiv.org/abs/2104.06301v3) | [Lean](NLQC/Papers/BluhmChristandlSpeelman/) | [Guide](docs/sources/BluhmChristandlSpeelman.md) |
 | **Escolà-Farràs & Speelman (PRL 2023)** — *Single-qubit loss-tolerant quantum position verification protocol secure against entangled attackers* | [arXiv:2212.03674v3](https://arxiv.org/abs/2212.03674v3) | [Lean](NLQC/Papers/EscolaFarrasSpeelmanLoss/) | [Guide](docs/sources/EscolaFarrasSpeelmanLoss.md) |
@@ -123,7 +124,10 @@ Import individual modules directly. The root module `NLQC` has no imports.
 | **Pauwels, Branciard, Pozas-Kerstjens & Gisin (PRA 2026)** — *Symmetric Localizable Multipartite Quantum Measurements from Pauli Orbits* | [arXiv:2509.01851v2](https://arxiv.org/abs/2509.01851v2) | [Lean](NLQC/Papers/PauwelsPauliOrbits/) | [Guide](docs/sources/PauwelsPauliOrbits.md) |
 | **Akibue & Miyazaki (PRA 2026)** — *Localization of joint quantum measurements on ℂ^d ⊗ ℂ^d by entangled resources with Schmidt number at most d* | [arXiv:2601.02660v2](https://arxiv.org/abs/2601.02660v2) | [Lean](NLQC/Papers/AkibueMiyazaki/) | [Guide](docs/sources/AkibueMiyazaki.md) |
 
-### Supporting Pure-Math Results (3)
+## Bonus results in pure mathematics
+
+The library also includes the following standalone theorems.
+
 | Paper | Reference | Code | Theorems |
 |---|---|---|---|
 | **Marshall Hall Jr. (Annals of Math. 1947)** — *On the sum and product of continued fractions*, Thm. 3.1 | Annals of Math. 48(4), 966–993 | [Lean](NLQC/Papers/Hall1947/) | [Guide](docs/sources/Hall1947.md) |
