@@ -2,6 +2,7 @@ import NLQCTests.AuditCommand
 import NLQC.Core.CDQS.CDSRoute
 import NLQC.Papers.AsadiCulfMay.Applications
 import NLQC.Papers.AsadiCulfMay.ClassInclusion
+import NLQC.Papers.AsadiCulfMay.QuantumCDS
 import NLQC.Papers.AsadiCulfMay.RoutingOmegaOne
 
 #audit NLQC.Papers.AsadiCulfMay.rankBound
@@ -18,3 +19,6 @@ import NLQC.Papers.AsadiCulfMay.RoutingOmegaOne
 #audit NLQC.Math.qnp_eq_ite
 #audit NLQC.Math.qnp_andBit
 #audit NLQC.Entropy.appendixOmegaOne_holds
+#audit NLQC.Papers.AsadiCulfMay.cdqs_support_matrix
+#audit NLQC.Papers.AsadiCulfMay.cdqs_eq_bits
+#audit NLQC.Papers.AsadiCulfMay.cdqs_disjointness

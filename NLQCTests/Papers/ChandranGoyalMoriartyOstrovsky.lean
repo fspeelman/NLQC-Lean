@@ -1,0 +1,5 @@
+import NLQCTests.AuditCommand
+import NLQC.Papers.ChandranGoyalMoriartyOstrovsky.ClassicalRelay
+
+#audit NLQC.Papers.ChandranGoyalMoriartyOstrovsky.relay_positions
+#audit NLQC.Papers.ChandranGoyalMoriartyOstrovsky.classical_relay

@@ -4,9 +4,10 @@ version: "v0.4"
 project:
   name: "NLQC-Lean"
   description: >-
-    Lean 4 formalizations of selected results from 33 papers on non-local
+    Lean 4 formalizations of selected results from 31 papers on non-local
     quantum computation, quantum position verification, port-based
-    teleportation, measurement localization and supporting mathematics.
+    teleportation and measurement localization. The library also includes
+    supporting results in pure mathematics.
   authors:
     - "Florian Speelman"
   license: "Apache-2.0"
@@ -84,6 +85,10 @@ sources:
     id: "https://arxiv.org/abs/2609.24291v1"
     relationship: formalizes
     note: "See docs/sources/HasegawaMataraarachchi.md for scope."
+  - title: "Position-based cryptography"
+    id: "https://doi.org/10.1007/978-3-642-03356-8_23"
+    relationship: formalizes
+    note: "Classical relay attack in a timed-message model. See docs/sources/ChandranGoyalMoriartyOstrovsky.md."
   - title: "A Monogamy-of-Entanglement Game With Applications to Device-Independent Quantum Cryptography"
     id: "https://arxiv.org/abs/1210.4359v3"
     relationship: formalizes
